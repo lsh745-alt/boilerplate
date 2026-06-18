@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(wsl -d test -e bash -c \"ps aux | grep shadcn | grep -v grep\" 2>&1)",
+      "Read(//mnt/c/Users/dongw/AppData/Local/Temp/claude/--wsl-localhost-test-home-tunalee-workstation/46f878a7-9072-465b-8486-f91d3fd789b0/tasks/**)",
+      "PowerShell(wsl -d test -e bash -c \"cd ~/workstation && cp .env.local.example .env.local && echo 'copied'\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \". ~/.nvm/nvm.sh && cd ~/workstation && npm run lint 2>&1\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \". ~/.nvm/nvm.sh && cd ~/workstation && node_modules/.bin/next --version\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \". ~/.nvm/nvm.sh && cd ~/workstation && node_modules/.bin/next --help 2>&1 | grep -A2 lint\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \". ~/.nvm/nvm.sh && cd ~/workstation && node_modules/.bin/next --help 2>&1\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \"cd ~/workstation && git init 2>&1 && echo '---init done---' && ls .git/\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \"cd ~/workstation && cat .gitignore | grep env\" 2>&1)",
+      "PowerShell(wsl -d test -e bash -c \"cd ~/workstation && git add -A && git status --short | head -30\" 2>&1)"
+    ]
+  }
+}
